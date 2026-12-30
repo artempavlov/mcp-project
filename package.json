@@ -10,6 +10,7 @@
   },
   "files": [
     "index.js",
+    "storage.js",
     "tui.tsx",
     "rpc.js"
   ],

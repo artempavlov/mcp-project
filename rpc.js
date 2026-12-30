@@ -17,7 +17,7 @@ export const McpProject = Rpc.define({
     set: {
       input: object({ name: string, mode }),
       output: object({}),
-      errors: { unavailable: object({}) },
+      errors: { unavailable: object({}), storage: object({}) },
     },
   },
   events: {},
